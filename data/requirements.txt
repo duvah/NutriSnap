@@ -1,0 +1,14 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+pillow
+tensorflow
+fastapi
+uvicorn
+python-multipart
+streamlit
+requests
+pytest
+httpx
+jupyter

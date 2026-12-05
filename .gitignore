@@ -1,3 +1,7 @@
 venv/
 data/raw/
 __pycache__/
+food10.zip
+data/diary.db
+.agents/
+.pytest_cache/

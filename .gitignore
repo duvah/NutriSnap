@@ -4,4 +4,4 @@ __pycache__/
 food10.zip
 data/diary.db
 .agents/
-.pytest_cache/
+.pytest_cache/data/food10/
